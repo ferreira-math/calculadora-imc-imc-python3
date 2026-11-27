@@ -1,6 +1,6 @@
 # Calculadora de IMC em Python
 
-Projeto acadêmico desenvolvido em Python para a disciplina de Lógica de Programação e Estrutura de Dados, do curso de Análise e Desenvolvimento de Sistemas.
+Projeto acadêmico desenvolvido em Python para o curso de Análise e Desenvolvimento de Sistemas.
 
 ## Sobre o projeto
 
